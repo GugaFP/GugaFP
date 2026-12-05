@@ -104,6 +104,19 @@ atividades acadêmicas do SENAI.
 
 ---
 
+## 🐍 Minhas contribuições
+
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg" />
+    <img alt="Snake animation" src="./profile/snake.svg" />
+  </picture>
+
+</div>
+
+---
 
 ## 🌐 Vamos nos conectar?
 
