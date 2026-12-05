@@ -92,6 +92,19 @@ atividades acadêmicas do SENAI.
 
 ---
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+  <img height="165" src="./profile/stats.svg" alt="GitHub Stats" />
+
+  <img height="165" src="./profile/top-langs.svg" alt="Most Used Languages" />
+
+</div>
+
+---
+
+
 ## 🌐 Vamos nos conectar?
 
 <div align="center">
