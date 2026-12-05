@@ -5,8 +5,9 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123C60,100:007ACC&height=200&section=header&text=Guilherme%20Fellipe&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20Software%20Development&descAlignY=60&descSize=16" />
 
 <a href="https://github.com/GugaFP">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Seja+bem-vindo+ao+meu+perfil!;Transformando+ideias+em+código.;Sempre+aprendendo+e+evoluindo." alt="Apresentação animada" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=2496ED&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Seja+bem-vindo+ao+meu+perfil%21;Transformando+ideias+em+c%C3%B3digo.;Sempre+aprendendo+e+evoluindo." alt="Typing SVG" />
 </a>
+
 
 <p>
   Desenvolvimento de software • Tecnologia • Inovação
