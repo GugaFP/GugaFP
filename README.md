@@ -1,29 +1,120 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2000&pause=1000&center=falso&vCenter=falso&repeat=verdadeiro&random=falso&width=435&lines=Ol%C3%A1%2C+meu+nome+%C3%A9+Guilherme+Fellipe;Seja+bem-vindo(a)+ao+meu+perfil!" alt="Typing SVG" /></a>
+<!-- BANNER PRINCIPAL -->
 
-<div>
-<p>Estudante/Universitário ;-)</p> 
+<div align="center">
 
-<p>Atualmente sou estudante de Desenvolvimento de Sistemas pelo Senai e universitário de Ciência da Computação pela USCS</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123C60,100:007ACC&height=200&section=header&text=Guilherme%20Fellipe&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20Software%20Development&descAlignY=60&descSize=16" />
+
+<a href="https://github.com/GugaFP">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Seja+bem-vindo+ao+meu+perfil!;Transformando+ideias+em+código.;Sempre+aprendendo+e+evoluindo." alt="Apresentação animada" />
+</a>
+
+<p>
+  Desenvolvimento de software • Tecnologia • Inovação
+</p>
+
 </div>
 
-<div>
-  <a href="https://github.com/GugaFP">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=GugaFP&show_icons=true&theme=dark&include_all_commits=true&count_private=false"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GugaFP&layout=compact&langs_count=7&theme=dark"/>
+---
+
+## 👨‍💻 Sobre mim
+
+Olá! Meu nome é **Guilherme Fellipe**.
+
+Sou estudante de **Ciência da Computação pela USCS**, 
+com conhecimentos em **Desenvolvimento de Sistemas pelo SENAI**.
+
+Tenho interesse em desenvolvimento de software, 
+aplicações web, bancos de dados e criação de soluções 
+digitais que contribuam para resolver problemas reais.
+
+- 🎓 Graduando em Ciência da Computação.
+- 💻 Desenvolvendo projetos acadêmicos e pessoais.
+- 📚 Aprimorando meus conhecimentos em desenvolvimento Full Stack.
+- 🚀 Buscando evolução técnica e profissional.
+- 🤝 Interessado em novos desafios e projetos colaborativos.
+
+---
+
+## 🚀 Tecnologias e ferramentas
+
+### Front-end
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite" alt="HTML, CSS, JavaScript, React e Vite" />
+</p>
+
+### Back-end e banco de dados
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,mysql,postgres,supabase" alt="C, MySQL, PostgreSQL e Supabase" />
+</p>
+
+### Ferramentas e produtividade
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, VS Code e Figma" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" alt="Trello" />
+</p>
+
+---
+
+## 📂 Projetos em destaque
+
+### 📚 BookSpace
+
+Sistema de biblioteca digital desenvolvido como projeto 
+acadêmico de Ciência da Computação.
+
+Principais funcionalidades:
+
+- Catálogo digital com filtros de pesquisa.
+- Cadastro e autenticação de usuários.
+- Gerenciamento de reservas e empréstimos.
+- Painel administrativo.
+- Integração com banco de dados.
+
+**Tecnologias:** React, Vite, Supabase e PostgreSQL.
+
+### 📖 AuroraSite
+
+Desenvolvimento de uma página web para a Aurora Biblioteca, 
+destinada a fins educacionais.
+
+[🔗 Acessar repositório](https://github.com/GugaFP/AuroraSite)
+
+### 🎮 Gamificaai
+
+Projeto de gamificação desenvolvido durante as 
+atividades acadêmicas do SENAI.
+
+[🔗 Acessar repositório](https://github.com/GugaFP/Gamificaai)
+
+---
+
+## 🌐 Vamos nos conectar?
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/guilherme-fellipe-0903b3242/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="mailto:guilhermefellipe817@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+
+<a href="https://github.com/GugaFP">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
 </div>
 
-<div style="display: inline_block"><br>
-<img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />
-<img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-<img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-<img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-<img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" />
-<img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
-<img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" />
+---
 
-<div>
-  <h2>:mailbox: Como chegar até mim:</h2>
-  <a href = "mailto:guilhermefellipe817@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/guilherme-fellipe-0903b3242/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href ="https://www.instagram.com/gugafellipe?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==/" targe"_blank"><img sc"https://img.icons8.com/?size=100&id=119026&format=png&color=000000"
+<div align="center">
 
+<i>Sempre aprendendo, evoluindo e construindo novas soluções.</i>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123C60,100:007ACC&height=120&section=footer" />
